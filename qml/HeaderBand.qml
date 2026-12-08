@@ -3,6 +3,7 @@ import Mosaic.Controls
 
 // A faixa na cor de destaque no topo das telas (a página roxa do OneNote no
 // telefone): o nome do app em versalete e, se houver, um cabeçalho grande.
+// O texto fica branco sobre o destaque nos dois temas.
 Rectangle {
     id: band
 
@@ -19,7 +20,7 @@ Rectangle {
         y: Theme.margin
         text: band.title
         textStyle: "title"
-        color: Theme.foreground
+        color: "#ffffff"
     }
 
     Text {
@@ -30,7 +31,7 @@ Rectangle {
         width: band.width - Theme.pageMargin * 2
         text: band.header
         elide: Text.ElideRight
-        color: Theme.foreground
+        color: "#ffffff"
         font.family: Theme.fontFamily
         font.pixelSize: Theme.fontPivotHeader
         font.weight: Font.Light
