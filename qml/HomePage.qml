@@ -81,6 +81,10 @@ Page {
         id: pivot
         anchors { left: parent.left; right: parent.right; top: parent.top; bottom: parent.bottom; bottomMargin: 64.8 }
         title: "Notas"
+        // Sobre a faixa na cor de destaque: branco nos dois temas.
+        titleColor: "#ffffff"
+        headerColor: "#ffffff"
+        headerDimColor: "#80ffffff"
 
         PivotItem {
             header: "recentes"
