@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Notas
+Name[en]=Notes
+Comment=Anotações, listas e tarefas
+Comment[en]=Notes, lists and to-dos
+Exec=mosaic-notes
+Icon=/usr/share/mosaic/qml/Mosaic/Controls/icons/note.svg
+Categories=Office;
